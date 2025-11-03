@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maxxenger</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Login -->
+  <div id="login-container">
+    <h1><i class="fas fa-comments"></i> Maxx<span>x</span>enger</h1>
+    <form id="login-form">
+      <input type="text" id="username" placeholder="Usuario" required />
+      <input type="password" id="password" placeholder="Contraseña" required />
+      <button type="submit">Ingresar</button>
+    </form>
+  </div>
+
+  <!-- App -->
+  <div id="app-container" class="hidden">
+    <aside class="sidebar">
+      <button id="toggle-sidebar-btn" title="Ocultar menú"><i class="fas fa-bars"></i></button>
+      <div id="logo">Maxx<span>x</span>enger</div>
+      <div class="profile">
+        <img id="sidebar-avatar" src="https://cdn.britannica.com/26/175326-050-8E3D0CF1/scene-Dumbo.jpg" alt="Foto de perfil" />
+        <h3 id="profile-name">Usuario</h3>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#" data-section="profile"><i class="fas fa-user-cog"></i> Perfil</a></li>
+          <li><a href="#" data-section="notifications"><i class="fas fa-bell"></i> Notificaciones <span class="notification-badge" id="notif-badge">0</span></a></li>
+          <li><a href="#" data-section="interaction"><i class="fas fa-comments"></i> Interacción</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content" id="main-content">
+      <h2>Bienvenido a Maxxenger</h2>
+      <p>Selecciona una opción del menú para comenzar.</p>
+    </main>
+  </div>
+
+  <audio id="sendSound" src="https://cdn.pixabay.com/download/audio/2023/05/11/audio_2a9e45214f.mp3?filename=message-14784.mp3"></audio>
+  <audio id="notifySound" src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_d9f8f8d6a2.mp3?filename=notification-1-6290.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
